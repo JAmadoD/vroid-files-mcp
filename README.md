@@ -159,6 +159,6 @@ where `args.json` holds, for example, `{"path": "C:\\models\\my_model.vroid"}`.
 
 ## License
 
-Free and source available under the AmadOpenSource License 1.0 (see [LICENSE](LICENSE)). In short: you may use it for anything, including in your business and to make money, and anything you make with it is yours. You may not sell the software itself, charge others to use or host it, or turn it into a paid or closed product. Free changed versions are welcome if they keep this license, publish their full source and credit "Based on vroid-files-mcp by Joshua Amado".
+Free and source available under the AmadoOpenSource License 1.0 (see [LICENSE](LICENSE)). In short: you may use it for anything, including in your business and to make money, and anything you make with it is yours. You may not sell the software itself, charge others to use or host it, or turn it into a paid or closed product. Free changed versions are welcome if they keep this license, publish their full source and credit "Based on vroid-files-mcp by Joshua Amado".
 
 Contributions are welcome; see [CONTRIBUTING.md](CONTRIBUTING.md).

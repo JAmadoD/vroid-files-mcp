@@ -7,7 +7,7 @@ name = "vroid-files-mcp"
 dynamic = ["version"]
 description = "MCP server that reads and patches VRoid Studio 2.x .vroid files"
 readme = "README.md"
-license = "LicenseRef-AmadOpenSource-1.0"
+license = "LicenseRef-AmadoOpenSource-1.0"
 license-files = ["LICENSE"]
 requires-python = ">=3.10"
 authors = [{ name = "JAmadoD" }]
